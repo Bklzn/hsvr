@@ -1,0 +1,7 @@
+.env
+*.log
+logs/
+temp/
+CXXHeaderDump/
+zDEV-UE4SS_v3.0.1*
+*.zip
